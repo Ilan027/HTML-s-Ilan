@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Centrado Flexible</title>
+
+    <style>
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            /* separacion entre imagenes */
+            padding: 20px;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            /* Elementos uno debajo del otro */
+            justify-content: center;
+            /* Centrar vertical */
+            align-items: center;
+            /* Centrar horizontal */
+            background-color: #f0f0f0;
+            font-family: Arial;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        a {
+            margin-top: 20px;
+            background-color: royalblue;
+            color: white;
+            padding: 12px 20px;
+            font-size: 20px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <img src="Robatech.png" alt="Imagen">
+
+    <a href="#">Mi Botón</a>
+
+    <div class="galeria">
+        <img src="SIS.png" alt="1">
+        <img src="NON.png" alt="2">
+        <img src="SIS.png" alt="3">
+        <img src="NON.png" alt="4">
+    </div>
+
+</body>
+
+</html>
